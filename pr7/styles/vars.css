@@ -1,0 +1,23 @@
+:root {
+    --font-normal: normal;
+    --font-accent: bold;
+
+    --font-size-normal: 16px;
+    --font-size-subtitle: 24px;
+    --font-size-title: 32px;
+
+    --space-little: 8px;
+    --space-medium: 16px;
+    --space-large: 32px;
+
+    --text-color-normal: #00104A;
+    --text-color-contrast: #FFFFFF;
+
+    --base-color: #FFFFFF;
+    --contrast-color: #00104A;
+
+    --gradient: linear-gradient(#FFFFFF30, #FFFFFF 90%);
+    --invert-gradient: linear-gradient(#FFFFFF, #ffffff);
+    --smoke: #ffffff30;
+    --border: 1px 4px 1px 1px solid var(var(--text-color-normal));
+}
